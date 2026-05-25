@@ -18,6 +18,14 @@ console.log(reversedTeachers);
 const longNames = teachers.filter((word) => word.length >= 5);
 console.log(longNames);
 
+const out = [];
+for (let i = 0, i < teachers.length; i++) {
+  if (teachers[i].length >= 5) out.push(teachers[i]);
+}
+
+const longNames = out;
+
+
 // 3. Rimuovi 'Ed' dall'array teachers
 const removeEd = teachers.splice(1,1);
 console.log(removeEd);
